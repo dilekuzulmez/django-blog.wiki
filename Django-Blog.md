@@ -1,4 +1,4 @@
- Kullandığım komutlar
+## **Kullandığım Komutlar**
 
  mkdir django
  cd django/
