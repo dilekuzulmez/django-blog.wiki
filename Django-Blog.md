@@ -4,7 +4,7 @@
 
  cd django/
 
- virtualenv -p python3 venv
+ virtualenv -p python3 myvenv
 
  source myvenv/bin/activate
 
